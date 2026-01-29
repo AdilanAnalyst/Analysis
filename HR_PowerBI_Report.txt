@@ -1,0 +1,3 @@
+HR Analytics Dashboard
+Metrics: Attrition Rate, Salary Analysis
+Tools: Power BI

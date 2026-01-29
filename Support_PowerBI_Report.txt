@@ -1,0 +1,3 @@
+Customer Support Ticket Dashboard
+Metrics: SLA, Avg Resolution Time
+Tools: Power BI, SQL

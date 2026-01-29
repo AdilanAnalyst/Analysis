@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Region,Product_Category,Sales,Profit
+1,2024-01-01,North,Electronics,12000,3000
+2,2024-01-02,South,Furniture,8000,2000
+3,2024-01-03,East,Office Supplies,5000,1200
+4,2024-01-04,West,Electronics,15000,4000
+5,2024-01-05,North,Furniture,7000,1800
+6,2024-01-06,South,Electronics,12000,3000
+7,2024-01-07,East,Furniture,8000,2000
+8,2024-01-08,West,Office Supplies,5000,1200
+9,2024-01-09,North,Electronics,15000,4000
+10,2024-01-10,South,Furniture,7000,1800
+11,2024-01-11,East,Electronics,12000,3000
+12,2024-01-12,West,Furniture,8000,2000
+13,2024-01-13,North,Office Supplies,5000,1200
+14,2024-01-14,South,Electronics,15000,4000
+15,2024-01-15,East,Furniture,7000,1800
+16,2024-01-16,West,Electronics,12000,3000
+17,2024-01-17,North,Furniture,8000,2000
+18,2024-01-18,South,Office Supplies,5000,1200
+19,2024-01-19,East,Electronics,15000,4000
+20,2024-01-20,West,Furniture,7000,1800
